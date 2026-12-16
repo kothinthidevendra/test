@@ -1,4 +1,4 @@
-name: Job
+name: auto
 on: push
 jobs:
   build:
@@ -6,6 +6,6 @@ jobs:
     steps:
       - run: |
             echo "hello world"
-            echo "this is githubactions"
+            echo "this is auto trigger"
       
   
